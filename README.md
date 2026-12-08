@@ -1,186 +1,194 @@
-
-<div align="center">
-
-# ⚡ SATYA SAI KUMAR
-
-### DATA ANALYST · PYTHON · GENERATIVE AI
-
-`HYDERABAD, INDIA` · `DATA × AI × AUTOMATION`
-
-<a href="https://linkedin.com/in/nsatyasai">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:nsatyasaichowdary1616@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</div>
+<p align="center">
+  Hyderabad, India 🇮🇳
+  <br/><br/>
+  <a href="https://www.linkedin.com/in/nsatyasai">
+    <img src="https://img.shields.io/badge/LINKEDIN-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:nsatyasaichowdary@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-2563EB?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://github.com/nsatyasaichowdary1616-debugk">
+    <img src="https://img.shields.io/badge/GITHUB-171717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
-<h2 align="center">⚡ TECHNOLOGY UNIVERSE</h2>
-<p align="center">Explore my technical stack</p>
+## ◈ 01 / THE INTRODUCTION
+
+> I don't just work with data. I build systems that make data useful.
+
+I'm a Python and Generative AI professional with 1 year of experience as a Data Analyst, focused on building reliable data pipelines, optimizing SQL workflows, developing business intelligence dashboards, and engineering intelligent AI applications.
+
+Currently exploring the intersection of **Data Analytics, LLMs, RAG and Agentic AI.**
+
+- ⚡ Python-powered ETL and data quality engineering
+- 📊 Business intelligence and KPI-driven reporting
+- 🧠 Retrieval-Augmented Generation and AI Agents
+- ☁️ AWS cloud technologies
+- 🔬 Interested in scalable AI and data-driven products
+
+---
+
+## ◈ 02 / THE IMPACT
+
+<p align="center">
+  <img src="https://img.shields.io/badge/120K%2B-RECORDS_VALIDATED-8B5CF6?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/15K%2B-DOCUMENTS_INDEXED-2563EB?style=for-the-badge"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/82%25-SQL_RUNTIME_REDUCTION-0891B2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/75%25-FASTER_DOCUMENT_LOOKUP-059669?style=for-the-badge"/>
+</p>
+
+---
+
+## ◈ 03 / MY TECH STACK
+
+**01 — Programming & Data**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,mysql,postgres,js,c"/>
+</p>
+
+**02 — Analytics & Visualization**
+
+<p>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+</p>
+
+**03 — Generative AI & Machine Learning**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,opencv"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LangGraph-6B46C1?style=flat-square"/>
+  <img src="https://img.shields.io/badge/AutoGen-0078D4?style=flat-square"/>
+  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
+  <img src="https://img.shields.io/badge/RAG-8B5CF6?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Agentic_AI-2563EB?style=flat-square"/>
+</p>
+
+**04 — Cloud & Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,git,github,react,django"/>
+</p>
+
+---
+
+## ◈ 04 / PROFESSIONAL JOURNEY
+
+### DATA ANALYST AI/ML
+**Vangrove Tech · Hyderabad, India**
+
+`December 2025`
+
+- Engineered Python and MySQL ETL validation pipelines across 120,000+ records, eliminating 14,000+ malformed records.
+- Developed Power BI dashboards covering 12 operational KPIs, saving 6+ hours per week in manual reporting.
+- Optimized SQL queries and indexing strategies, reducing query runtime by up to 82%.
+- Built an enterprise RAG assistant indexing 15K+ internal documents, reducing document lookup time by 75%.
+- Developed RAG and NLP semantic-routing workflows to evaluate 3,500+ customer feedback logs across nine categories.
+
+---
+
+## ◈ 05 / FEATURED AI WORK
 
 <table>
 <tr>
-<td align="center" width="33%">
-<h3>🐍 PROGRAMMING</h3>
-<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
-</td>
+<td width="50%" valign="top">
 
-<td align="center" width="33%">
-<h3>🧠 GENERATIVE AI</h3>
-<img src="https://img.shields.io/badge/LANGCHAIN-1C3C3C?style=for-the-badge"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/LANGGRAPH-7055C8?style=for-the-badge"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/AUTOGEN-0078D4?style=for-the-badge"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/RAG-9333EA?style=for-the-badge"/>
-</td>
+<h3>01. ENTERPRISE RAG ASSISTANT</h3>
 
-<td align="center" width="33%">
-<h3>🗄️ DATABASE</h3>
-<img src="https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-</td>
-</tr>
+<img src="https://img.shields.io/badge/GENERATIVE_AI-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/RAG-2563EB?style=flat-square"/>
 
-<tr>
-<td align="center">
-<h3>📊 ANALYTICS</h3>
-<img src="https://img.shields.io/badge/POWER_BI-EAB300?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/TABLEAU-1F4E79?style=for-the-badge&logo=tableau&logoColor=white"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-</td>
+An intelligent document retrieval system designed to ground LLM responses in internal knowledge.
 
-<td align="center">
-<h3>☁️ CLOUD & DEVOPS</h3>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/GITHUB_ACTIONS-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-</td>
+**Key Highlights**
+- 15K+ documents indexed.
+- Embeddings and hybrid semantic retrieval.
+- 75% reduction in document lookup time.
 
-<td align="center">
-<h3>⚙️ DEVELOPMENT</h3>
-<img src="https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/DJANGO-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/REST_APIS-334155?style=for-the-badge"/>
+**Stack:** Python · LangChain · LLMs · Vector Database
+
+</td>
+<td width="50%" valign="top">
+
+<h3>02. RAG & NLP SEMANTIC ROUTING</h3>
+
+<img src="https://img.shields.io/badge/NLP-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/AI_AUTOMATION-059669?style=flat-square"/>
+
+A Python-based workflow for evaluating customer feedback and routing information intelligently.
+
+**Key Highlights**
+- 3,500+ feedback logs processed.
+- Nine classification categories.
+- Edge-case guardrails and improved error handling.
+
+**Stack:** Python · RAG · NLP · LLMs
+
 </td>
 </tr>
 </table>
 
 ---
 
-<h2 align="center">🚀 ENGINEERING LAB</h2>
-<p align="center">Selected systems and workflows</p>
+## ◈ 06 / RECOGNITION & ACHIEVEMENTS
 
-<details>
-<summary>🟣 ENTERPRISE RAG KNOWLEDGE ASSISTANT</summary>
-<br/>
-<img src="https://img.shields.io/badge/RAG-9333EA?style=flat-square"/>
-<img src="https://img.shields.io/badge/LANGCHAIN-1C3C3C?style=flat-square"/>
-<ul>
-<li>Enterprise knowledge retrieval across 15K+ internal documents.</li>
-<li>Embedding-based and hybrid semantic retrieval.</li>
-<li>Reduced lookup time by 75%.</li>
-</ul>
-</details>
+<p align="center">
+  <img src="https://img.shields.io/badge/🏆_1ST_POSITION-BRAIN--O--VISION_AWS_HACKATHON_2025-F59E0B?style=for-the-badge"/>
+</p>
 
-<details>
-<summary>🔵 MULTI-AGENT AUDITING WORKFLOW</summary>
-<br/>
-<img src="https://img.shields.io/badge/AUTOGEN-0078D4?style=flat-square"/>
-<img src="https://img.shields.io/badge/AGENTIC_AI-7C3AED?style=flat-square"/>
-<ul>
-<li>Developed a multi-agent auditing workflow.</li>
-<li>Automated review and task execution processes.</li>
-</ul>
-</details>
+<p align="center">
+  Architected AWS infrastructure and developed a responsive full-stack application.
+</p>
 
-<details>
-<summary>🟢 DATA QUALITY & ETL ENGINE</summary>
-<br/>
-<img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square"/>
-<img src="https://img.shields.io/badge/MYSQL-4479A1?style=flat-square"/>
-<ul>
-<li>Validated 120K+ raw records.</li>
-<li>Eliminated 14K+ malformed records.</li>
-<li>Implemented schema checks and reconciliation.</li>
-</ul>
-</details>
+<p align="center">
+  <img src="https://img.shields.io/badge/🥇_WINNER-METALOOP_HEALTHCARE_2025-8B5CF6?style=for-the-badge"/>
+</p>
 
-<details>
-<summary>🟡 BUSINESS INTELLIGENCE DASHBOARDS</summary>
-<br/>
-<img src="https://img.shields.io/badge/POWER_BI-EAB300?style=flat-square"/>
-<img src="https://img.shields.io/badge/DAX-CA8A04?style=flat-square"/>
-<ul>
-<li>Created dashboards covering 12 operational KPIs.</li>
-<li>Saved 6+ hours of manual reporting weekly.</li>
-</ul>
-</details>
+<p align="center">
+  Developed a Unity-based molecular visualization application covering 20+ pharmaceutical compounds.
+</p>
 
 ---
 
-<h2 align="center">📡 IMPACT METRICS</h2>
+## ◈ 07 / EDUCATION
 
-<table>
-<tr>
-<td align="center"><h2>120K+</h2>RECORDS VALIDATED</td>
-<td align="center"><h2>15K+</h2>RAG DOCUMENTS</td>
-<td align="center"><h2>75%</h2>FASTER LOOKUPS</td>
-</tr>
-<tr>
-<td align="center"><h2>14K+</h2>BAD RECORDS REMOVED</td>
-<td align="center"><h2>12</h2>BI KPIs</td>
-<td align="center"><h2>6+ HRS</h2>SAVED WEEKLY</td>
-</tr>
-</table>
+**B.Tech — Computer Science and Engineering**
+
+MLR Institute of Technology (MLRIT)
+
+`2021 – 2025` · `CGPA: 7.34 / 10`
 
 ---
 
-<h2 align="center">🏆 ACHIEVEMENTS</h2>
+## ◈ 08 / LET'S BUILD SOMETHING
 
-<div align="center">
+I'm interested in opportunities across:
 
-<img src="https://img.shields.io/badge/1ST_POSITION-BRAIN--O--VISION_AWS_HACKATHON-7C3AED?style=for-the-badge"/>
+- Data Analytics & Business Intelligence
+- Python Development
+- Generative AI & Agentic AI
+- RAG Application Engineering
 
-<br/><br/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/nsatyasai">
+    <img src="https://img.shields.io/badge/LET'S_CONNECT-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
 
-<img src="https://img.shields.io/badge/WINNER-METALOOP_HEALTHCARE-0891B2?style=for-the-badge"/>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:6D28D9,100:0891B2&height=120&section=footer"/>
+</p>
 
-<p>Unity VR molecular visualization · 20+ pharmaceutical compounds</p>
-
-</div>
-
----
-
-<div align="center">
-
-<h2>LET'S BUILD SOMETHING INTELLIGENT.</h2>
-
-<a href="https://linkedin.com/in/nsatyasai">
-<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:nsatyasaichowdary1616@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL_ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-`THINK` → `BUILD` → `AUTOMATE` → `INNOVATE`
-
-</div>
+<p align="center">
+  <b>THINK IN DATA. BUILD WITH AI. CREATE IMPACT.</b>
+</p>
