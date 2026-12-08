@@ -1,131 +1,263 @@
 
-<p align="center">
-  <img src="orbit-banner.svg" width="100%" alt="Sai Kumar - 3D Banner" />
-</p>
+<div align="center">
 
-<h1 align="center">Hi, I'm Sai Kumar 👋</h1>
+<img src="./orbit.svg" width="100%" alt="Satya Sai Kumar - Data and AI"/>
 
-<h3 align="center">
-  Data Analyst | Python Developer | Generative AI Engineer
-</h3>
+<br/>
 
-<p align="center">Hyderabad, India 🇮🇳</p>
+<a href="https://linkedin.com/in/nsatyasai">
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:nsatyasaichowdary1616@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://github.com/nsatyasaichowdary1616-debugk">
+<img src="https://img.shields.io/badge/GITHUB-EXPLORE-222222?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/nsatyasai">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:nsatyasaichowdary@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
-  </a>
-  <a href="https://github.com/nsatyasaichowdary1616-debugk">
-    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" />
-  </a>
-</p>
+<br/><br/>
+
+`HYDERABAD, INDIA` &nbsp; ◆ &nbsp; `DATA × AI` &nbsp; ◆ &nbsp; `OPEN TO OPPORTUNITIES`
+
+</div>
 
 ---
 
-## 👨‍💻 About Me
+<div align="center">
 
-I'm a Python and Generative AI professional with 1 year of experience as a Data Analyst.
+# ◈ THE SKILL UNIVERSE ◈
 
-I specialize in developing Python ETL pipelines, SQL-based data validation, Power BI dashboards, and intelligent applications using Retrieval-Augmented Generation (RAG) and Agentic AI.
+`SELECTED TECHNOLOGIES`
 
-- 💼 Data Analyst AI/ML Professional at Vangrove Tech
-- 🐍 Python, SQL, ETL & Data Quality Engineering
-- 📊 Power BI, Tableau & Business Intelligence
-- 🤖 RAG, LLMs & Multi-Agent AI Applications
-- ☁️ AWS EC2 & S3
-- 🚀 Interested in Data Analytics and AI Engineering
+</div>
 
----
+<table>
+<tr>
+<td align="center" width="33%">
 
-## 🛠️ Technical Skills
+### 🐍 CODE
 
-**Programming Languages**
-- Python, SQL, C, JavaScript
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
 
-**Data Analytics & Business Intelligence**
-- Pandas, NumPy, Power BI, Tableau, DAX
-- Advanced Excel, ETL, Data Validation
-- MySQL, PostgreSQL
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
 
-**Generative AI & Machine Learning**
-- Generative AI, LLMs, RAG, Agentic AI
-- LangChain, LangGraph, AutoGen
-- HuggingFace, Scikit-learn, TensorFlow
-- Embeddings, Vector Databases, Semantic Search
-- Prompt Engineering
+<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
 
-**Cloud & Development Tools**
-- AWS (EC2, S3)
-- Git, GitHub, REST APIs
-- React, Django
+</td>
+<td align="center" width="33%">
 
----
+### 🧠 GENERATIVE AI
 
-## 💼 Professional Experience
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" alt="LangChain"/>
 
-### Data Analyst AI/ML | Vangrove Tech
-**December 2025 – Present | Hyderabad, India**
+<img src="https://img.shields.io/badge/LangGraph-6D55CC?style=for-the-badge" alt="LangGraph"/>
 
-- **ETL & Data Validation:** Engineered Python (Pandas) and MySQL ETL validation pipelines across 120,000+ records, eliminating 14,000+ malformed records.
-- **Business Intelligence:** Built and validated Power BI dashboards covering 12 operational KPIs, saving 6+ hours per week in manual reporting.
-- **SQL Optimization:** Optimized SQL queries and indexing strategies, reducing query execution time by up to 82%.
-- **Enterprise RAG Development:** Built an enterprise RAG assistant indexing 15K+ internal documents using embeddings and hybrid semantic retrieval, reducing lookup time by 75%.
-- **AI Application Evaluation:** Developed Python-based RAG and NLP semantic-routing workflows for 3,500+ customer feedback logs across nine categories.
+<img src="https://img.shields.io/badge/AutoGen-0078D4?style=for-the-badge" alt="AutoGen"/>
 
----
+<img src="https://img.shields.io/badge/RAG-9333EA?style=for-the-badge" alt="RAG"/>
 
-## 🚀 Projects
+</td>
+<td align="center" width="33%">
 
-### 1. Enterprise RAG Assistant
-**Python | LangChain | LLMs | Embeddings | Vector Database**
+### 🗄️ DATABASE
 
-- Developed an enterprise RAG assistant to retrieve relevant information from internal documents.
-- Indexed 15K+ internal documents into a vector database.
-- Implemented embeddings and hybrid semantic retrieval to ground LLM responses.
-- Reduced document query lookup time by 75%.
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
 
-### 2. RAG & NLP Semantic Routing System
-**Python | RAG | NLP | LLMs**
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
 
-- Developed a Python-based RAG and NLP semantic-routing workflow.
-- Processed and evaluated 3,500+ customer feedback logs.
-- Validated response relevance and classification accuracy across nine categories.
-- Implemented edge-case guardrails and improved error handling.
+<img src="https://img.shields.io/badge/SQL-CC7722?style=for-the-badge" alt="SQL"/>
 
----
+</td>
+</tr>
+<tr>
+<td align="center">
 
-## 🏆 Awards & Achievements
+### 📊 ANALYTICS
 
-- 🥇 **1st Position – BRAIN-O-VISION AWS Hackathon (2025)**
-  - Architected AWS infrastructure and developed a responsive full-stack application.
+<img src="https://img.shields.io/badge/Power_BI-EAB300?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
 
-- 🏆 **Winner – METALOOP Healthcare Domain (2025)**
-  - Developed an interactive Unity-based molecular visualization application covering 20+ pharmaceutical compounds.
+<img src="https://img.shields.io/badge/Tableau-1F4E79?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
 
----
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
 
-## 🎓 Education
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
 
-**Bachelor of Technology – Computer Science and Engineering**
+</td>
+<td align="center">
 
-MLR Institute of Technology (MLRIT)  
-2021 – 2025 | CGPA: 7.34 / 10.0
+### ☁️ CLOUD & DEVOPS
+
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS"/>
+
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+
+</td>
+<td align="center">
+
+### ⚙️ DEVELOPMENT
+
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+
+<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
+
+<img src="https://img.shields.io/badge/REST_API-334155?style=for-the-badge" alt="REST API"/>
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 📫 Let's Connect
+<div align="center">
 
-I'm interested in opportunities involving:
+# ◈ LIVE PROJECT ARCHIVE ◈
 
-- Data Analytics & Business Intelligence
-- Python Development
-- Generative AI & Agentic AI
-- RAG Application Development
-- AI Engineering
+`OPEN A PROJECT MODULE`
 
-<p align="center">
-  <b>Turning Data into Insights. Building Intelligence with AI. 🚀</b>
-</p>
+</div>
+
+<details>
+<summary>🟣 <b>01 — ENTERPRISE RAG KNOWLEDGE ASSISTANT</b></summary>
+
+**STACK:** Python · LangChain · Embeddings · Vector Database · Hybrid Search
+
+- Built a retrieval workflow across 15K+ internal documents.
+- Implemented embeddings and hybrid semantic retrieval.
+- Reduced information lookup time by 75%.
+
+</details>
+
+<details>
+<summary>🔵 <b>02 — MULTI-AGENT AUDITING SYSTEM</b></summary>
+
+**STACK:** Python · AutoGen · Agentic AI
+
+- Developed a multi-agent workflow for automated auditing.
+- Applied agent-based task execution and review.
+
+</details>
+
+<details>
+<summary>🟢 <b>03 — DATA QUALITY ENGINE</b></summary>
+
+**STACK:** Python · Pandas · MySQL · ETL
+
+- Validated 120K+ raw records.
+- Identified and eliminated 14K+ malformed records.
+- Applied schema checks and source-to-target reconciliation.
+
+</details>
+
+<details>
+<summary>🟡 <b>04 — BUSINESS INTELLIGENCE CONTROL PANEL</b></summary>
+
+**STACK:** Power BI · DAX · MySQL
+
+- Built dashboards covering 12 operational KPIs.
+- Added reporting filters and drill-down analysis.
+- Saved 6+ hours of manual reporting each week.
+
+</details>
+
+<sub>These are descriptions of work completed; company-confidential code and data are not published here.</sub>
+
+---
+
+<div align="center">
+
+# ◈ IMPACT SIGNALS ◈
+
+</div>
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+# 120K+
+
+**ROWS VALIDATED**
+
+</td>
+<td align="center" width="33%">
+
+# 15K+
+
+**RAG DOCUMENTS**
+
+</td>
+<td align="center" width="33%">
+
+# 75%
+
+**FASTER LOOKUP**
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+# 14K+
+
+**BAD RECORDS REMOVED**
+
+</td>
+<td align="center">
+
+# 12
+
+**BI KPIs**
+
+</td>
+<td align="center">
+
+# 6+ HRS
+
+**SAVED / WEEK**
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+# ◈ ACHIEVEMENTS ◈
+
+<img src="https://img.shields.io/badge/1ST_POSITION-BRAIN--O--VISION_AWS_HACKATHON-7C3AED?style=for-the-badge" alt="AWS Hackathon award"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/WINNER-METALOOP_HEALTHCARE-0891B2?style=for-the-badge" alt="Metaloop award"/>
+
+<br/>
+
+**Unity VR molecular visualization — 20+ pharmaceutical compounds**
+
+</div>
+
+---
+
+<div align="center">
+
+# ◈ TRANSMISSION OPEN ◈
+
+**Have a problem worth solving? Let's connect.**
+
+<a href="https://linkedin.com/in/nsatyasai">
+<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
+</a>
+
+<a href="mailto:nsatyasaichowdary1616@gmail.com">
+<img src="https://img.shields.io/badge/SEND_AN_EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email"/>
+</a>
+
+<br/><br/>
+
+<sub>ENGINEERED BY SATYA SAI KUMAR · HYDERABAD, INDIA</sub>
+
+</div>
