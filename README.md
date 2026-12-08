@@ -1,23 +1,25 @@
 
 <div align="center">
 
-<img src="./orbit.svg" width="100%" alt="Satya Sai Kumar - Data and AI"/>
+<img src="./nsatyasaichowdary1616-debugk/satya-animated-banner.gif" width="100%" alt="Satya Sai Kumar animated AI banner"/>
 
 <br/>
 
 <a href="https://linkedin.com/in/nsatyasai">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LINKEDIN-00A6D6?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:nsatyasaichowdary1616@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+<img src="https://img.shields.io/badge/EMAIL-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://github.com/nsatyasaichowdary1616-debugk">
-<img src="https://img.shields.io/badge/GITHUB-EXPLORE-222222?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GITHUB-20232A?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-`HYDERABAD, INDIA` &nbsp; ◆ &nbsp; `DATA × AI` &nbsp; ◆ &nbsp; `OPEN TO OPPORTUNITIES`
+**DATA ANALYST** &nbsp; ✦ &nbsp; **PYTHON DEVELOPER** &nbsp; ✦ &nbsp; **GENAI ENGINEER**
+
+`HYDERABAD, INDIA` &nbsp; `DATA × AI × AUTOMATION`
 
 </div>
 
@@ -25,86 +27,83 @@
 
 <div align="center">
 
-# ◈ THE SKILL UNIVERSE ◈
-
-`SELECTED TECHNOLOGIES`
+## ◈ TECH UNIVERSE ◈
+*My tools. My playground.*
 
 </div>
 
 <table>
 <tr>
-<td align="center" width="33%">
+<td align="center" width="33%" bgcolor="#102B50">
 
 ### 🐍 CODE
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
 
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
-
-</td>
-<td align="center" width="33%">
-
-### 🧠 GENERATIVE AI
-
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" alt="LangChain"/>
-
-<img src="https://img.shields.io/badge/LangGraph-6D55CC?style=for-the-badge" alt="LangGraph"/>
-
-<img src="https://img.shields.io/badge/AutoGen-0078D4?style=for-the-badge" alt="AutoGen"/>
-
-<img src="https://img.shields.io/badge/RAG-9333EA?style=for-the-badge" alt="RAG"/>
+<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
 
 </td>
-<td align="center" width="33%">
+<td align="center" width="33%" bgcolor="#28134A">
+
+### 🧠 GENAI
+
+<img src="https://img.shields.io/badge/LANGCHAIN-1C3C3C?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/LANGGRAPH-7055C8?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/AUTOGEN-0078D4?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/RAG-9333EA?style=for-the-badge"/>
+
+</td>
+<td align="center" width="33%" bgcolor="#40250D">
 
 ### 🗄️ DATABASE
 
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
 
-<img src="https://img.shields.io/badge/SQL-CC7722?style=for-the-badge" alt="SQL"/>
+<img src="https://img.shields.io/badge/SQL-CC7722?style=for-the-badge"/>
 
 </td>
 </tr>
 <tr>
-<td align="center">
+<td align="center" bgcolor="#403408">
 
 ### 📊 ANALYTICS
 
-<img src="https://img.shields.io/badge/Power_BI-EAB300?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+<img src="https://img.shields.io/badge/POWER_BI-EAB300?style=for-the-badge&logo=powerbi&logoColor=black"/>
 
-<img src="https://img.shields.io/badge/Tableau-1F4E79?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
+<img src="https://img.shields.io/badge/TABLEAU-1F4E79?style=for-the-badge&logo=tableau&logoColor=white"/>
 
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
 
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-
-</td>
-<td align="center">
-
-### ☁️ CLOUD & DEVOPS
-
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS"/>
-
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 
 </td>
-<td align="center">
+<td align="center" bgcolor="#073B4C">
+
+### ☁️ CLOUD
+
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900"/>
+
+<img src="https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/GITHUB_ACTIONS-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+
+</td>
+<td align="center" bgcolor="#401B37">
 
 ### ⚙️ DEVELOPMENT
 
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+<img src="https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
 
-<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django"/>
+<img src="https://img.shields.io/badge/DJANGO-092E20?style=for-the-badge&logo=django&logoColor=white"/>
 
-<img src="https://img.shields.io/badge/REST_API-334155?style=for-the-badge" alt="REST API"/>
+<img src="https://img.shields.io/badge/REST_API-334155?style=for-the-badge"/>
 
 </td>
 </tr>
@@ -114,86 +113,83 @@
 
 <div align="center">
 
-# ◈ LIVE PROJECT ARCHIVE ◈
-
-`OPEN A PROJECT MODULE`
+## ◈ ENGINEERING LAB ◈
+*Open a module to explore.*
 
 </div>
 
 <details>
-<summary>🟣 <b>01 — ENTERPRISE RAG KNOWLEDGE ASSISTANT</b></summary>
+<summary>🟣 <b>AI CORE — ENTERPRISE RAG ASSISTANT</b></summary>
 
-**STACK:** Python · LangChain · Embeddings · Vector Database · Hybrid Search
+`PYTHON` `LANGCHAIN` `EMBEDDINGS` `VECTOR SEARCH`
 
-- Built a retrieval workflow across 15K+ internal documents.
-- Implemented embeddings and hybrid semantic retrieval.
+- Enterprise knowledge retrieval across 15K+ internal documents.
+- Hybrid semantic retrieval and embedding-based search.
 - Reduced information lookup time by 75%.
 
 </details>
 
 <details>
-<summary>🔵 <b>02 — MULTI-AGENT AUDITING SYSTEM</b></summary>
+<summary>🔵 <b>AGENT CORE — MULTI-AGENT AUDITING</b></summary>
 
-**STACK:** Python · AutoGen · Agentic AI
+`PYTHON` `AUTOGEN` `AGENTIC AI`
 
-- Developed a multi-agent workflow for automated auditing.
-- Applied agent-based task execution and review.
+- Developed a multi-agent auditing workflow.
+- Automated data review and task execution.
 
 </details>
 
 <details>
-<summary>🟢 <b>03 — DATA QUALITY ENGINE</b></summary>
+<summary>🟢 <b>DATA CORE — ETL & QUALITY ENGINE</b></summary>
 
-**STACK:** Python · Pandas · MySQL · ETL
+`PYTHON` `PANDAS` `MYSQL`
 
 - Validated 120K+ raw records.
-- Identified and eliminated 14K+ malformed records.
-- Applied schema checks and source-to-target reconciliation.
+- Eliminated 14K+ malformed records.
+- Implemented schema checks and source-to-target reconciliation.
 
 </details>
 
 <details>
-<summary>🟡 <b>04 — BUSINESS INTELLIGENCE CONTROL PANEL</b></summary>
+<summary>🟡 <b>VISUAL CORE — BUSINESS INTELLIGENCE</b></summary>
 
-**STACK:** Power BI · DAX · MySQL
+`POWER BI` `DAX` `MYSQL`
 
-- Built dashboards covering 12 operational KPIs.
-- Added reporting filters and drill-down analysis.
-- Saved 6+ hours of manual reporting each week.
+- Built dashboards across 12 operational KPIs.
+- Added drill-down reporting and metric validation.
+- Saved 6+ hours of manual reporting weekly.
 
 </details>
-
-<sub>These are descriptions of work completed; company-confidential code and data are not published here.</sub>
 
 ---
 
 <div align="center">
 
-# ◈ IMPACT SIGNALS ◈
+## ◈ IMPACT / OUTPUT ◈
 
 </div>
 
 <table>
 <tr>
-<td align="center" width="33%">
+<td align="center">
 
 # 120K+
 
-**ROWS VALIDATED**
+**RECORDS VALIDATED**
 
 </td>
-<td align="center" width="33%">
+<td align="center">
 
 # 15K+
 
 **RAG DOCUMENTS**
 
 </td>
-<td align="center" width="33%">
+<td align="center">
 
 # 75%
 
-**FASTER LOOKUP**
+**LOOKUP TIME REDUCTION**
 
 </td>
 </tr>
@@ -216,7 +212,7 @@
 
 # 6+ HRS
 
-**SAVED / WEEK**
+**SAVED WEEKLY**
 
 </td>
 </tr>
@@ -226,13 +222,13 @@
 
 <div align="center">
 
-# ◈ ACHIEVEMENTS ◈
+## ◈ ACHIEVEMENT UNLOCKED ◈
 
-<img src="https://img.shields.io/badge/1ST_POSITION-BRAIN--O--VISION_AWS_HACKATHON-7C3AED?style=for-the-badge" alt="AWS Hackathon award"/>
+<img src="https://img.shields.io/badge/1ST_POSITION-BRAIN--O--VISION_AWS_HACKATHON-7C3AED?style=for-the-badge"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/WINNER-METALOOP_HEALTHCARE-0891B2?style=for-the-badge" alt="Metaloop award"/>
+<img src="https://img.shields.io/badge/WINNER-METALOOP_HEALTHCARE-0891B2?style=for-the-badge"/>
 
 <br/>
 
@@ -244,20 +240,19 @@
 
 <div align="center">
 
-# ◈ TRANSMISSION OPEN ◈
+## ◈ LET'S CONNECT ◈
 
-**Have a problem worth solving? Let's connect.**
+**Ideas are better when built together.**
 
 <a href="https://linkedin.com/in/nsatyasai">
-<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
+<img src="https://img.shields.io/badge/CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-
 <a href="mailto:nsatyasaichowdary1616@gmail.com">
-<img src="https://img.shields.io/badge/SEND_AN_EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email"/>
+<img src="https://img.shields.io/badge/CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<sub>ENGINEERED BY SATYA SAI KUMAR · HYDERABAD, INDIA</sub>
+`DREAM` &nbsp; ◆ &nbsp; `BUILD` &nbsp; ◆ &nbsp; `INNOVATE`
 
 </div>
