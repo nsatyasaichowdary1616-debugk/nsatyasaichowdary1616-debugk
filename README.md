@@ -1,83 +1,168 @@
 <div align="center">
-  <img src="./assets/satya-hero.svg" alt="Nune Satya Sai Kumar — AI Engineer" width="100%" />
-</div>
 
-<br />
+<img src="./orbit-banner.svg" width="100%" alt="Satya Sai Kumar - Data and AI Banner"/>
 
-### About
+<br/>
 
-AI Engineer based in **Hyderabad, India**, with 1 year of professional experience building **Generative AI applications**, **enterprise Retrieval-Augmented Generation (RAG)** systems, and **multi-agent workflows**. I work across the stack—from Python NLP pipelines, LangGraph orchestration, and SQL optimization to FastAPI/React applications deployed on AWS with Docker and GitHub Actions.
+<a href="https://www.linkedin.com/in/nsatyasai">
+  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:nsatyasaichowdary1616@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://github.com/nsatyasaichowdary1616-debugk">
+  <img src="https://img.shields.io/badge/GITHUB-24292F?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-- **Current Role:** AI Engineer at **Vangrove Tech** (Hyderabad, India)
-- **Education:** B.Tech in Computer Science and Engineering — **MLR Institute of Technology** (2021–2025, CGPA: 7.34/10.0)
-- **Focus Areas:** Enterprise RAG, Agentic AI, LLM Orchestration, Data Engineering, and Cloud CI/CD
+<br/><br/>
 
----
+<img src="https://img.shields.io/badge/LOCATION-Hyderabad%2C%20India-555555?style=flat-square" />
+<img src="https://img.shields.io/badge/FOCUS-Data%20%26%20AI-7B2FF7?style=flat-square" />
+<img src="https://img.shields.io/badge/EXPERIENCE-1%20Year-007ACC?style=flat-square" />
 
-### Impact & Experience Highlights
-
-**AI Engineer — Vangrove Tech** *(Dec 2025 – Present)*
-- **Enterprise RAG:** Built an enterprise RAG assistant with hybrid semantic retrieval, reducing document lookup time by **75%**.
-- **NLP & Workflow Automation:** Engineered Python NLP and semantic-routing workflows across **3,500+ customer feedback records** across 9 categories, cutting manual review by **8 hours/week**.
-- **Data Engineering:** Built Python (Pandas) and MySQL ETL pipelines to validate and reconcile **120,000+ records**, eliminating **14,000+ malformed entries**.
-- **SQL & Cloud CI/CD:** Reduced MySQL query latency from **4.5s to <1.8s** via CTEs, indexing, and query optimization; automated testing, Docker builds, and AWS EC2 deployments with GitHub Actions.
-
----
-
-### Selected Projects
-
-| Project | Overview | Tech Stack |
-| :--- | :--- | :--- |
-| **[ForgeOps](https://github.com/nsatyasaichowdary1616-debugk?tab=repositories)**<br/>*Agentic Enterprise Operations Platform* | Full-stack enterprise workflow platform where specialized AI agents handle request classification, policy validation, and tool-based API execution with human-in-the-loop approval checkpoints, audit logging, and authentication. | `React` `FastAPI` `LangGraph` `PostgreSQL` `Docker` |
-| **[Enterprise AI Integration & Observability Platform](https://github.com/nsatyasaichowdary1616-debugk?tab=repositories)** | Full-stack integration and monitoring platform connecting enterprise services via REST APIs, paired with a RAG-powered troubleshooting assistant trained on application logs and incident docs for contextual error analysis. | `Python` `FastAPI` `React` `LangChain` `RAG` `PostgreSQL` `AWS` |
-
----
-
-### Awards & Recognition
-
-- **1st Position — BRAIN-O-VISION AWS Hackathon 2025:** Architected AWS infrastructure and built a responsive full-stack application.
-- **Winner (Healthcare Domain) — METALOOP 2025:** Engineered an interactive Unity-based visualization app to explore molecular structures and spatial relationships across 20+ pharmaceutical compounds.
-
----
-
-### Technical Stack
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | Python, SQL, C |
-| **Generative AI** | LLMs, RAG, Prompt Engineering, Embeddings, Semantic Search, Hugging Face |
-| **Agentic AI** | AI Agents, Multi-Agent Systems, LangChain, LangGraph, Tool-Based API Execution, Human-in-the-Loop Workflows |
-| **AI & Data Science** | NLP, Text Classification, Semantic Routing, ETL, Data Cleaning & Quality Assessment, Pandas, NumPy, Scikit-learn |
-| **Backend & Databases** | FastAPI, Django, REST APIs, API Integration, PostgreSQL, MySQL, Vector Databases |
-| **Cloud & DevOps** | AWS EC2, AWS S3, Docker, Git, GitHub, GitHub Actions, CI/CD |
-
----
-
-### GitHub Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nsatyasaichowdary1616-debugk&bg_color=190B12&color=E5B5C7&line=C77B9B&point=F8F0F3&area=true&area_color=451126&hide_border=true" alt="GitHub Contribution Graph" width="100%" />
 </div>
 
 ---
 
-### Connect
+<h2 align="center">✦ ABOUT ME</h2>
 
-<p align="left">
-  <a href="mailto:nsatyasaichowdary1616@gmail.com">
-    <img src="https://img.shields.io/badge/Email-nsatyasaichowdary1616%40gmail.com-451126?style=for-the-badge&logo=gmail&logoColor=F8F0F3" alt="Email" />
-  </a>
-  <a href="https://github.com/nsatyasaichowdary1616-debugk">
-    <img src="https://img.shields.io/badge/GitHub-nsatyasaichowdary1616--debugk-190B12?style=for-the-badge&logo=github&logoColor=F8F0F3" alt="GitHub" />
-  </a>
-  <!-- Replace YOUR-LINKEDIN-HANDLE with your actual LinkedIn username -->
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN-HANDLE">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-701A3D?style=for-the-badge&logo=linkedin&logoColor=F8F0F3" alt="LinkedIn" />
-  </a>
-</p>
+I'm **Satya Sai Kumar**, a Data Analyst and GenAI Engineer with 1 year of professional experience. I work on building reliable data pipelines, analytical dashboards, and AI-powered applications.
 
-<br />
+My interests include turning complex data into actionable insights and developing intelligent systems using Retrieval-Augmented Generation and multi-agent AI architectures.
+
+---
+
+<h2 align="center">⚡ IMPACT AT A GLANCE</h2>
+
+<table>
+<tr>
+<td align="center" width="20%">
+<h2>120K+</h2>
+<sub>Records Validated</sub>
+</td>
+<td align="center" width="20%">
+<h2>14K+</h2>
+<sub>Malformed Records Removed</sub>
+</td>
+<td align="center" width="20%">
+<h2>12</h2>
+<sub>Operational KPIs</sub>
+</td>
+<td align="center" width="20%">
+<h2>6+ hrs</h2>
+<sub>Weekly Time Saved</sub>
+</td>
+<td align="center" width="20%">
+<h2>82%</h2>
+<sub>SQL Runtime Reduction</sub>
+</td>
+</tr>
+</table>
+
+---
+
+<h2 align="center">🛠️ TECH STACK</h2>
 
 <div align="center">
-  <img src="./assets/satya-footer.svg" alt="Footer" width="100%" />
+
+**Programming & Data**
+
+<img src="https://skillicons.dev/icons?i=python,java,js,c,mysql,postgres" />
+
+<br/>
+
+**Analytics & Machine Learning**
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+
+<br/><br/>
+
+**Generative AI & Agentic AI**
+
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" />
+<img src="https://img.shields.io/badge/LangGraph-202020?style=for-the-badge" />
+<img src="https://img.shields.io/badge/AutoGen-0078D4?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RAG-7B2FF7?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Agentic%20AI-00A6A6?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+
+<br/><br/>
+
+**Cloud, Development & Deployment**
+
+<img src="https://skillicons.dev/icons?i=aws,docker,github,githubactions,react,fastapi" />
+
+</div>
+
+---
+
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
+
+<h3>01. ForgeOps — AI-Powered Enterprise Workflow Platform</h3>
+
+An enterprise workflow platform that combines AI agents with human approval processes to manage operational requests and automate workflows.
+
+- LangGraph-based agent orchestration and workflow execution.
+- Approval management, audit logs, and incident tracking.
+- Persistent workflow state and knowledge-document management.
+
+**Tech:** React, TypeScript, Python, FastAPI, LangGraph, OpenAI API, SQLite.
+
+<h3>02. Enterprise RAG Assistant</h3>
+
+An AI-powered document assistant designed to retrieve relevant information from large internal knowledge bases using semantic search and retrieval-augmented generation.
+
+- Indexed 15K+ documents for knowledge retrieval.
+- Implemented embeddings and hybrid semantic retrieval.
+- Improved document lookup speed by 75%.
+
+**Tech:** Python, LangChain, LLMs, Embeddings, Vector Database, RAG.
+
+---
+
+<h2 align="center">🏆 ACHIEVEMENTS</h2>
+
+<div align="center">
+
+🏅 **1st Place — BRAIN-O-VISION AWS Hackathon (2023)**
+
+🏆 **Winner — METALOOP Healthcare (2025)**
+
+</div>
+
+---
+
+<h2 align="center">💼 PROFESSIONAL EXPERIENCE</h2>
+
+**Data Analyst | AI/ML — Vangrove Tech**
+
+- Developed Python ETL pipelines and performed data quality validation.
+- Built Power BI dashboards and operational KPI reporting.
+- Worked on RAG assistants and multi-agent AI solutions.
+- Implemented CI/CD workflows using GitHub Actions, Docker, and AWS EC2 in a development environment.
+
+---
+
+<div align="center">
+
+<h3>Let's Connect & Build Something Intelligent.</h3>
+
+<a href="https://www.linkedin.com/in/nsatyasai">
+  <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:nsatyasaichowdary1616@gmail.com">
+  <img src="https://img.shields.io/badge/Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<sub>Building with data. Creating with AI. Learning every day.</sub>
+
 </div>
