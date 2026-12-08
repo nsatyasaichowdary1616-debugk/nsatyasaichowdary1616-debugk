@@ -1,3 +1,7 @@
+
+<div align="center">
+  <img src="./orbit-banner.svg" width="100%" alt="Satya Sai Kumar - Data and AI"/>
+</div>
 <p align="center">
   Hyderabad, India 🇮🇳
   <br/><br/>
